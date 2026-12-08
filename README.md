@@ -57,6 +57,7 @@ One problem every day is better than solving hundreds once in a while.
 | [1848-minimum-distance-to-the-target-element](https://github.com/Narolayash/LeetCode_Dump/tree/master/1848-minimum-distance-to-the-target-element) |
 | [1854-maximum-population-year](https://github.com/Narolayash/LeetCode_Dump/tree/master/1854-maximum-population-year) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Narolayash/LeetCode_Dump/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2256-minimum-average-difference](https://github.com/Narolayash/LeetCode_Dump/tree/master/2256-minimum-average-difference) |
 | [2540-minimum-common-value](https://github.com/Narolayash/LeetCode_Dump/tree/master/2540-minimum-common-value) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Narolayash/LeetCode_Dump/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Narolayash/LeetCode_Dump/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -213,6 +214,7 @@ One problem every day is better than solving hundreds once in a while.
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Narolayash/LeetCode_Dump/tree/master/1352-product-of-the-last-k-numbers) |
 | [1854-maximum-population-year](https://github.com/Narolayash/LeetCode_Dump/tree/master/1854-maximum-population-year) |
+| [2256-minimum-average-difference](https://github.com/Narolayash/LeetCode_Dump/tree/master/2256-minimum-average-difference) |
 ## Quicksort
 |  |
 | ------- |
