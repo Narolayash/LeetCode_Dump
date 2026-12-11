@@ -1,6 +1,6 @@
 /* Write your T-SQL query statement below */
 
-Select class 
+SELECT class 
 FROM Courses
-Group By class
-Having Count(student) >= 5
+GROUP BY class
+HAVING COUNT(student) >= 5
