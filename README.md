@@ -66,6 +66,7 @@ One problem every day is better than solving hundreds once in a while.
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Narolayash/LeetCode_Dump/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Narolayash/LeetCode_Dump/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/Narolayash/LeetCode_Dump/tree/master/3731-find-missing-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Narolayash/LeetCode_Dump/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Math
 |  |
 | ------- |
@@ -81,6 +82,7 @@ One problem every day is better than solving hundreds once in a while.
 | [3360-stone-removal-game](https://github.com/Narolayash/LeetCode_Dump/tree/master/3360-stone-removal-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Narolayash/LeetCode_Dump/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Narolayash/LeetCode_Dump/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Narolayash/LeetCode_Dump/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3870-count-commas-in-range](https://github.com/Narolayash/LeetCode_Dump/tree/master/3870-count-commas-in-range) |
 ## Sorting
 |  |
@@ -93,6 +95,7 @@ One problem every day is better than solving hundreds once in a while.
 | [2089-find-target-indices-after-sorting-array](https://github.com/Narolayash/LeetCode_Dump/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Narolayash/LeetCode_Dump/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3731-find-missing-elements](https://github.com/Narolayash/LeetCode_Dump/tree/master/3731-find-missing-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Narolayash/LeetCode_Dump/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -232,6 +235,7 @@ One problem every day is better than solving hundreds once in a while.
 |  |
 | ------- |
 | [1323-maximum-69-number](https://github.com/Narolayash/LeetCode_Dump/tree/master/1323-maximum-69-number) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Narolayash/LeetCode_Dump/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Database
 |  |
 | ------- |
