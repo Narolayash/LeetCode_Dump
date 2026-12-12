@@ -253,6 +253,7 @@ One problem every day is better than solving hundreds once in a while.
 | [0596-classes-with-at-least-5-students](https://github.com/Narolayash/LeetCode_Dump/tree/master/0596-classes-with-at-least-5-students) |
 | [0607-sales-person](https://github.com/Narolayash/LeetCode_Dump/tree/master/0607-sales-person) |
 | [1068-product-sales-analysis-i](https://github.com/Narolayash/LeetCode_Dump/tree/master/1068-product-sales-analysis-i) |
+| [1075-project-employees-i](https://github.com/Narolayash/LeetCode_Dump/tree/master/1075-project-employees-i) |
 | [1148-article-views-i](https://github.com/Narolayash/LeetCode_Dump/tree/master/1148-article-views-i) |
 | [1280-students-and-examinations](https://github.com/Narolayash/LeetCode_Dump/tree/master/1280-students-and-examinations) |
 | [1327-list-the-products-ordered-in-a-period](https://github.com/Narolayash/LeetCode_Dump/tree/master/1327-list-the-products-ordered-in-a-period) |
