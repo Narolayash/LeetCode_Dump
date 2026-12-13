@@ -41,6 +41,7 @@ One problem every day is better than solving hundreds once in a while.
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Narolayash/LeetCode_Dump/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/Narolayash/LeetCode_Dump/tree/master/0014-longest-common-prefix) |
 | [0075-sort-colors](https://github.com/Narolayash/LeetCode_Dump/tree/master/0075-sort-colors) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Narolayash/LeetCode_Dump/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0169-majority-element](https://github.com/Narolayash/LeetCode_Dump/tree/master/0169-majority-element) |
@@ -103,6 +104,7 @@ One problem every day is better than solving hundreds once in a while.
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/Narolayash/LeetCode_Dump/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Narolayash/LeetCode_Dump/tree/master/0020-valid-parentheses) |
 | [0387-first-unique-character-in-a-string](https://github.com/Narolayash/LeetCode_Dump/tree/master/0387-first-unique-character-in-a-string) |
 | [0443-string-compression](https://github.com/Narolayash/LeetCode_Dump/tree/master/0443-string-compression) |
@@ -309,4 +311,8 @@ One problem every day is better than solving hundreds once in a while.
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Narolayash/LeetCode_Dump/tree/master/1352-product-of-the-last-k-numbers) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/Narolayash/LeetCode_Dump/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
