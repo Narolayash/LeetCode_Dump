@@ -79,6 +79,7 @@ One problem every day is better than solving hundreds once in a while.
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/Narolayash/LeetCode_Dump/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1323-maximum-69-number](https://github.com/Narolayash/LeetCode_Dump/tree/master/1323-maximum-69-number) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Narolayash/LeetCode_Dump/tree/master/1352-product-of-the-last-k-numbers) |
+| [2165-smallest-value-of-the-rearranged-number](https://github.com/Narolayash/LeetCode_Dump/tree/master/2165-smallest-value-of-the-rearranged-number) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Narolayash/LeetCode_Dump/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3360-stone-removal-game](https://github.com/Narolayash/LeetCode_Dump/tree/master/3360-stone-removal-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Narolayash/LeetCode_Dump/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -94,6 +95,7 @@ One problem every day is better than solving hundreds once in a while.
 | [1051-height-checker](https://github.com/Narolayash/LeetCode_Dump/tree/master/1051-height-checker) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Narolayash/LeetCode_Dump/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Narolayash/LeetCode_Dump/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2165-smallest-value-of-the-rearranged-number](https://github.com/Narolayash/LeetCode_Dump/tree/master/2165-smallest-value-of-the-rearranged-number) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Narolayash/LeetCode_Dump/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3731-find-missing-elements](https://github.com/Narolayash/LeetCode_Dump/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Narolayash/LeetCode_Dump/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
