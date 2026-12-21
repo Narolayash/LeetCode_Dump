@@ -255,6 +255,7 @@ One problem every day is better than solving hundreds once in a while.
 | [0595-big-countries](https://github.com/Narolayash/LeetCode_Dump/tree/master/0595-big-countries) |
 | [0596-classes-with-at-least-5-students](https://github.com/Narolayash/LeetCode_Dump/tree/master/0596-classes-with-at-least-5-students) |
 | [0607-sales-person](https://github.com/Narolayash/LeetCode_Dump/tree/master/0607-sales-person) |
+| [0610-triangle-judgement](https://github.com/Narolayash/LeetCode_Dump/tree/master/0610-triangle-judgement) |
 | [1068-product-sales-analysis-i](https://github.com/Narolayash/LeetCode_Dump/tree/master/1068-product-sales-analysis-i) |
 | [1075-project-employees-i](https://github.com/Narolayash/LeetCode_Dump/tree/master/1075-project-employees-i) |
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/Narolayash/LeetCode_Dump/tree/master/1141-user-activity-for-the-past-30-days-i) |
