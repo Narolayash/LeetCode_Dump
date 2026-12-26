@@ -69,6 +69,7 @@ One problem every day is better than solving hundreds once in a while.
 | [3718-smallest-missing-multiple-of-k](https://github.com/Narolayash/LeetCode_Dump/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/Narolayash/LeetCode_Dump/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Narolayash/LeetCode_Dump/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/Narolayash/LeetCode_Dump/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -100,6 +101,7 @@ One problem every day is better than solving hundreds once in a while.
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Narolayash/LeetCode_Dump/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3731-find-missing-elements](https://github.com/Narolayash/LeetCode_Dump/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Narolayash/LeetCode_Dump/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/Narolayash/LeetCode_Dump/tree/master/3842-toggle-light-bulbs) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -152,6 +154,7 @@ One problem every day is better than solving hundreds once in a while.
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Narolayash/LeetCode_Dump/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/Narolayash/LeetCode_Dump/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/Narolayash/LeetCode_Dump/tree/master/3498-reverse-degree-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/Narolayash/LeetCode_Dump/tree/master/3842-toggle-light-bulbs) |
 ## Tree
 |  |
 | ------- |
@@ -188,6 +191,7 @@ One problem every day is better than solving hundreds once in a while.
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Narolayash/LeetCode_Dump/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Narolayash/LeetCode_Dump/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/Narolayash/LeetCode_Dump/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Narolayash/LeetCode_Dump/tree/master/3842-toggle-light-bulbs) |
 ## Linked List
 |  |
 | ------- |
