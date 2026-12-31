@@ -334,4 +334,8 @@ One problem every day is better than solving hundreds once in a while.
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Narolayash/LeetCode_Dump/tree/master/0014-longest-common-prefix) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Narolayash/LeetCode_Dump/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
