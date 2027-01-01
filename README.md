@@ -170,6 +170,7 @@ One problem every day is better than solving hundreds once in a while.
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Narolayash/LeetCode_Dump/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0278-first-bad-version](https://github.com/Narolayash/LeetCode_Dump/tree/master/0278-first-bad-version) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Narolayash/LeetCode_Dump/tree/master/0700-search-in-a-binary-search-tree) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Narolayash/LeetCode_Dump/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2540-minimum-common-value](https://github.com/Narolayash/LeetCode_Dump/tree/master/2540-minimum-common-value) |
@@ -338,4 +339,8 @@ One problem every day is better than solving hundreds once in a while.
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/Narolayash/LeetCode_Dump/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Narolayash/LeetCode_Dump/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
