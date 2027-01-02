@@ -119,6 +119,7 @@ One problem every day is better than solving hundreds once in a while.
 | [0709-to-lower-case](https://github.com/Narolayash/LeetCode_Dump/tree/master/0709-to-lower-case) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Narolayash/LeetCode_Dump/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1773-count-items-matching-a-rule](https://github.com/Narolayash/LeetCode_Dump/tree/master/1773-count-items-matching-a-rule) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Narolayash/LeetCode_Dump/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Narolayash/LeetCode_Dump/tree/master/1844-replace-all-digits-with-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Narolayash/LeetCode_Dump/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2278-percentage-of-letter-in-string](https://github.com/Narolayash/LeetCode_Dump/tree/master/2278-percentage-of-letter-in-string) |
@@ -189,6 +190,7 @@ One problem every day is better than solving hundreds once in a while.
 | [0169-majority-element](https://github.com/Narolayash/LeetCode_Dump/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/Narolayash/LeetCode_Dump/tree/master/0387-first-unique-character-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Narolayash/LeetCode_Dump/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Narolayash/LeetCode_Dump/tree/master/1796-second-largest-digit-in-a-string) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/Narolayash/LeetCode_Dump/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2540-minimum-common-value](https://github.com/Narolayash/LeetCode_Dump/tree/master/2540-minimum-common-value) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Narolayash/LeetCode_Dump/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
